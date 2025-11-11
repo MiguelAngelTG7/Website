@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "name": "Ministerio de Adoración",
+    "description": "Guiamos a la congregación en la adoración a través de la música y canto congregacional.",
+    "icon": "🎵",
+    "image": "/images/ministerio-adoracion.jpg",
+    "leader": "María González",
+    "contact": {
+      "email": "adoracion@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Jueves 7:00 PM",
+      "service": "Domingos 9:00 AM"
+    },
+    "requirements": [
+      "Corazón para adorar",
+      "Compromiso con los ensayos",
+      "Disposición para servir"
+    ],
+    "activities": [
+      "Ensayos semanales",
+      "Ministración en servicios",
+      "Eventos especiales",
+      "Talleres de música"
+    ],
+    "category": "musica",
+    "isActive": true,
+    "memberCount": 15,
+    "established": "2020"
+  },
+  {
+    "id": 2,
+    "name": "Ministerio Infantil",
+    "description": "Enseñamos a los niños el amor de Dios a través de actividades dinámicas y enseñanza bíblica.",
+    "icon": "👶",
+    "image": "/images/ministerio-infantil.jpg",
+    "leader": "Ana Rodríguez",
+    "contact": {
+      "email": "ninos@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Sábados 4:00 PM",
+      "service": "Domingos 9:00 AM (Escuela Dominical)"
+    },
+    "requirements": [
+      "Amor por los niños",
+      "Paciencia y creatividad",
+      "Certificado de antecedentes (para mayores de edad)"
+    ],
+    "activities": [
+      "Escuela Dominical",
+      "Actividades recreativas",
+      "Escuela Bíblica de Vacaciones",
+      "Eventos especiales para niños"
+    ],
+    "category": "educacion",
+    "isActive": true,
+    "memberCount": 12,
+    "ageRange": "0-12 años",
+    "established": "2020"
+  },
+  {
+    "id": 3,
+    "name": "Ministerio de Jóvenes",
+    "description": "Formamos a los jóvenes en su fe y los equipamos para impactar su generación.",
+    "icon": "🔥",
+    "image": "/images/ministerio-jovenes.jpg",
+    "leader": "Carlos Mendoza",
+    "contact": {
+      "email": "jovenes@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Sábados 6:00 PM",
+      "activities": "Viernes 7:30 PM (Reunión semanal)"
+    },
+    "requirements": [
+      "Tener entre 13-25 años",
+      "Compromiso con las actividades",
+      "Deseo de crecer espiritualmente"
+    ],
+    "activities": [
+      "Reuniones semanales",
+      "Retiros y campamentos",
+      "Actividades evangelísticas",
+      "Deportes y recreación"
+    ],
+    "category": "juventud",
+    "isActive": true,
+    "memberCount": 28,
+    "ageRange": "13-25 años",
+    "established": "2020"
+  },
+  {
+    "id": 4,
+    "name": "Ministerio de Evangelismo",
+    "description": "Llevamos el mensaje del evangelio a nuestra comunidad y más allá.",
+    "icon": "📢",
+    "image": "/images/ministerio-evangelismo.jpg",
+    "leader": "Roberto Silva",
+    "contact": {
+      "email": "evangelismo@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Martes 7:00 PM",
+      "outreach": "Sábados 10:00 AM"
+    },
+    "requirements": [
+      "Pasión por las almas",
+      "Disponibilidad para salir a las calles",
+      "Conocimiento básico del evangelio"
+    ],
+    "activities": [
+      "Evangelismo callejero",
+      "Campañas evangelísticas",
+      "Visitas domiciliarias",
+      "Distribución de literatura"
+    ],
+    "category": "evangelismo",
+    "isActive": true,
+    "memberCount": 10,
+    "established": "2020"
+  },
+  {
+    "id": 5,
+    "name": "Ministerio de Intercesión",
+    "description": "Sostenemos la iglesia y la comunidad a través de la oración constante.",
+    "icon": "🙏",
+    "image": "/images/ministerio-intercesion.jpg",
+    "leader": "Esperanza López",
+    "contact": {
+      "email": "intercesion@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Miércoles 6:00 AM (Madrugada)",
+      "prayer": "Todos los días 6:00 PM"
+    },
+    "requirements": [
+      "Vida de oración personal",
+      "Compromiso con la intercesión",
+      "Discreción y confidencialidad"
+    ],
+    "activities": [
+      "Cadenas de oración",
+      "Intercesión por la iglesia",
+      "Oración por la ciudad",
+      "Vigilias de oración"
+    ],
+    "category": "oracion",
+    "isActive": true,
+    "memberCount": 18,
+    "established": "2020"
+  },
+  {
+    "id": 6,
+    "name": "Ministerio de Matrimonios y Familias",
+    "description": "Fortalecemos los matrimonios y familias según el plan de Dios.",
+    "icon": "👨‍👩‍👧‍👦",
+    "image": "/images/ministerio-familias.jpg",
+    "leader": "Pastor Juan y Esposa",
+    "contact": {
+      "email": "familias@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Primer sábado del mes 7:00 PM",
+      "counseling": "Por cita previa"
+    },
+    "requirements": [
+      "Ser matrimonio comprometido",
+      "Testimonio cristiano sólido",
+      "Disponibilidad para aconsejar"
+    ],
+    "activities": [
+      "Talleres matrimoniales",
+      "Consejería familiar",
+      "Retiros de parejas",
+      "Actividades familiares"
+    ],
+    "category": "familia",
+    "isActive": true,
+    "memberCount": 8,
+    "targetAudience": "Matrimonios",
+    "established": "2021"
+  },
+  {
+    "id": 7,
+    "name": "Ministerio de Hospitalidad",
+    "description": "Recibimos a los visitantes y nuevos miembros con el amor de Cristo.",
+    "icon": "🤗",
+    "image": "/images/ministerio-hospitalidad.jpg",
+    "leader": "Carmen Torres",
+    "contact": {
+      "email": "hospitalidad@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Último viernes del mes 7:00 PM",
+      "service": "Domingos desde 8:30 AM"
+    },
+    "requirements": [
+      "Carácter amable y servicial",
+      "Disponibilidad domingos",
+      "Corazón para los visitantes"
+    ],
+    "activities": [
+      "Recepción de visitantes",
+      "Seguimiento a nuevos",
+      "Organización de eventos sociales",
+      "Coordinación de refrigerios"
+    ],
+    "category": "servicio",
+    "isActive": true,
+    "memberCount": 14,
+    "established": "2020"
+  },
+  {
+    "id": 8,
+    "name": "Ministerio de Medios Audiovisuales",
+    "description": "Apoyamos los servicios con tecnología para la transmisión y producción.",
+    "icon": "🎬",
+    "image": "/images/ministerio-medios.jpg",
+    "leader": "Miguel Ángel Vargas",
+    "contact": {
+      "email": "medios@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Jueves 8:00 PM",
+      "service": "Domingos desde 8:00 AM"
+    },
+    "requirements": [
+      "Conocimientos técnicos básicos",
+      "Puntualidad y responsabilidad",
+      "Disposición para aprender"
+    ],
+    "activities": [
+      "Transmisiones en vivo",
+      "Grabación de servicios",
+      "Manejo de sonido",
+      "Producción de contenido"
+    ],
+    "category": "tecnico",
+    "isActive": true,
+    "memberCount": 6,
+    "established": "2021"
+  },
+  {
+    "id": 9,
+    "name": "Ministerio de Damas",
+    "description": "Fortalecemos a las mujeres en su rol como hijas de Dios y siervas del Reino.",
+    "icon": "👩",
+    "image": "/images/ministerio-damas.jpg",
+    "leader": "Rosa Martínez",
+    "contact": {
+      "email": "damas@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Segundo sábado del mes 3:00 PM",
+      "activities": "Según programación mensual"
+    },
+    "requirements": [
+      "Ser mujer comprometida con Dios",
+      "Deseo de crecer espiritualmente",
+      "Disponibilidad para participar"
+    ],
+    "activities": [
+      "Estudios bíblicos femeninos",
+      "Talleres de capacitación",
+      "Actividades de confraternidad",
+      "Proyectos de servicio comunitario"
+    ],
+    "category": "genero",
+    "isActive": true,
+    "memberCount": 22,
+    "targetAudience": "Mujeres",
+    "established": "2021"
+  },
+  {
+    "id": 10,
+    "name": "Ministerio de Varones",
+    "description": "Equipamos a los hombres para ser líderes cristianos en sus hogares y comunidad.",
+    "icon": "👨",
+    "image": "/images/ministerio-varones.jpg",
+    "leader": "Fernando Ruiz",
+    "contact": {
+      "email": "varones@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Tercer sábado del mes 6:00 PM",
+      "activities": "Actividades deportivas y de servicio"
+    },
+    "requirements": [
+      "Ser varón comprometido con Dios",
+      "Deseo de liderazgo cristiano",
+      "Disponibilidad para servir"
+    ],
+    "activities": [
+      "Estudios sobre liderazgo masculino",
+      "Actividades deportivas",
+      "Proyectos de servicio",
+      "Mentorías entre varones"
+    ],
+    "category": "genero",
+    "isActive": true,
+    "memberCount": 16,
+    "targetAudience": "Hombres",
+    "established": "2022"
+  },
+  {
+    "id": 11,
+    "name": "Ministerio de Apoyo Social",
+    "description": "Servimos a las necesidades prácticas de nuestra comunidad con el amor de Cristo.",
+    "icon": "❤️",
+    "image": "/images/ministerio-social.jpg",
+    "leader": "Lucía Herrera",
+    "contact": {
+      "email": "social@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Sábados 4:00 PM",
+      "outreach": "Según necesidades de la comunidad"
+    },
+    "requirements": [
+      "Corazón sensible a las necesidades",
+      "Disponibilidad para actividades sociales",
+      "Espíritu de servicio"
+    ],
+    "activities": [
+      "Ollas comunes",
+      "Donación de ropa y alimentos",
+      "Visitas a hospitales",
+      "Apoyo a familias necesitadas"
+    ],
+    "category": "social",
+    "isActive": true,
+    "memberCount": 20,
+    "established": "2020"
+  },
+  {
+    "id": 12,
+    "name": "Ministerio de Discipulado",
+    "description": "Formamos discípulos maduros que reproduzcan la vida de Cristo en otros.",
+    "icon": "📚",
+    "image": "/images/ministerio-discipulado.jpg",
+    "leader": "Pastor Asociado",
+    "contact": {
+      "email": "discipulado@iacymsantaanita.org",
+      "phone": "+51 999 123 456"
+    },
+    "schedule": {
+      "meetings": "Grupos pequeños durante la semana",
+      "training": "Sábados 5:00 PM"
+    },
+    "requirements": [
+      "Ser cristiano maduro",
+      "Conocimiento bíblico sólido",
+      "Compromiso a largo plazo"
+    ],
+    "activities": [
+      "Grupos de discipulado",
+      "Mentorías personales",
+      "Escuelas de formación",
+      "Desarrollo de líderes"
+    ],
+    "category": "educacion",
+    "isActive": true,
+    "memberCount": 12,
+    "established": "2020"
+  }
+]

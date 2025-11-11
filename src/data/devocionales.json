@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "La Fidelidad de Dios en Tiempos Difíciles",
+    "subtitle": "Refugio seguro en la tormenta",
+    "content": "En los momentos más oscuros de nuestra vida, cuando las circunstancias parecen abrumarnos y el futuro se ve incierto, es cuando más necesitamos recordar la fidelidad inquebrantable de nuestro Dios...",
+    "verse": "Fiel es Dios, quien los ha llamado a tener comunión con su Hijo Jesucristo, nuestro Señor.",
+    "reference": "1 Corintios 1:9",
+    "author": "Pastor Juan Pérez",
+    "date": "2025-11-10",
+    "category": "fidelidad",
+    "readTime": 5,
+    "image": "/images/devocional-fidelidad.jpg",
+    "tags": ["fidelidad", "confianza", "esperanza", "dificultades"],
+    "featured": true,
+    "excerpt": "Descubre cómo la fidelidad de Dios se manifiesta incluso en nuestros momentos más difíciles.",
+    "reflection": [
+      "¿En qué momentos de tu vida has experimentado la fidelidad de Dios?",
+      "¿Cómo puedes confiar más en Dios durante las dificultades?",
+      "¿Qué promesas bíblicas te dan esperanza hoy?"
+    ],
+    "prayer": "Padre celestial, gracias por tu fidelidad constante. Ayúdanos a confiar en ti incluso cuando no podemos ver el camino adelante. Fortalece nuestra fe y recuérdanos que tú nunca nos abandonas. En el nombre de Jesús, amén."
+  },
+  {
+    "id": 2,
+    "title": "El Poder de la Oración",
+    "subtitle": "Conectando con el corazón de Dios",
+    "content": "La oración no es simplemente un ritual religioso o una lista de peticiones que presentamos ante Dios. Es una invitación divina a entrar en comunión íntima con nuestro Creador...",
+    "verse": "Por tanto, acerquémonos confiadamente al trono de la gracia para recibir misericordia y hallar gracia para el oportuno socorro.",
+    "reference": "Hebreos 4:16",
+    "author": "Esperanza López",
+    "date": "2025-11-08",
+    "category": "oracion",
+    "readTime": 4,
+    "image": "/images/devocional-oracion.jpg",
+    "tags": ["oración", "comunión", "gracia", "intimidad"],
+    "featured": false,
+    "excerpt": "Explora la importancia de la oración como medio de comunicación con Dios.",
+    "reflection": [
+      "¿Cómo es tu vida de oración actualmente?",
+      "¿Qué obstáculos enfrentas para orar regularmente?",
+      "¿Cómo puedes profundizar tu comunión con Dios a través de la oración?"
+    ],
+    "prayer": "Señor, enséñanos a orar como Jesús enseñó a sus discípulos. Ayúdanos a desarrollar una vida de oración constante y efectiva. Que nuestro tiempo contigo sea dulce y transformador. Amén."
+  },
+  {
+    "id": 3,
+    "title": "Viviendo con Propósito",
+    "subtitle": "Descubriendo el plan de Dios para tu vida",
+    "content": "Cada uno de nosotros ha sido creado con un propósito específico en el corazón de Dios. No somos producto de la casualidad, sino que fuimos formados intencionalmente por un Dios que nos ama...",
+    "verse": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice Jehová, pensamientos de paz, y no de mal, para daros el fin que esperáis.",
+    "reference": "Jeremías 29:11",
+    "author": "María González",
+    "date": "2025-11-06",
+    "category": "proposito",
+    "readTime": 6,
+    "image": "/images/devocional-proposito.jpg",
+    "tags": ["propósito", "llamado", "planes de Dios", "identidad"],
+    "featured": true,
+    "excerpt": "Descubre cómo encontrar y vivir el propósito que Dios tiene para tu vida.",
+    "reflection": [
+      "¿Qué talentos y dones has recibido de Dios?",
+      "¿Cómo puedes usar tus habilidades para servir a otros?",
+      "¿Qué pasos prácticos puedes dar para alinear tu vida con el propósito de Dios?"
+    ],
+    "prayer": "Padre, revélanos tu propósito para nuestras vidas. Ayúdanos a caminar en los planes que tienes preparados para nosotros y a usar nuestros dones para tu gloria y el bien de otros. En el nombre de Jesús, amén."
+  },
+  {
+    "id": 4,
+    "title": "La Gracia Transformadora",
+    "subtitle": "Cuando Dios cambia nuestros corazones",
+    "content": "La gracia de Dios no es solo el perdón de nuestros pecados, aunque eso es fundamental. La gracia es el poder transformador que nos permite vivir una vida nueva...",
+    "verse": "Mas por la gracia de Dios soy lo que soy; y su gracia no ha sido en vano para conmigo.",
+    "reference": "1 Corintios 15:10",
+    "author": "Roberto Silva",
+    "date": "2025-11-04",
+    "category": "gracia",
+    "readTime": 5,
+    "image": "/images/devocional-gracia.jpg",
+    "tags": ["gracia", "transformación", "perdón", "nueva vida"],
+    "featured": false,
+    "excerpt": "Comprende cómo la gracia de Dios tiene el poder de transformar completamente nuestras vidas.",
+    "reflection": [
+      "¿Cómo has experimentado la gracia transformadora de Dios?",
+      "¿En qué áreas de tu vida necesitas más de su gracia?",
+      "¿Cómo puedes mostrar gracia a otros como Dios te la ha mostrado a ti?"
+    ],
+    "prayer": "Dios de gracia, gracias por tu amor inmerecido hacia nosotros. Continúa transformando nuestros corazones y ayúdanos a ser canales de tu gracia para otros. Que tu gracia sea suficiente en nuestras debilidades. Amén."
+  },
+  {
+    "id": 5,
+    "title": "La Importancia de la Comunidad",
+    "subtitle": "Crecer juntos en la fe",
+    "content": "Dios no nos diseñó para vivir la vida cristiana en soledad. Desde el principio, estableció la importancia de la comunidad y las relaciones...",
+    "verse": "Y considerémonos unos a otros para estimularnos al amor y a las buenas obras; no dejando de congregarnos.",
+    "reference": "Hebreos 10:24-25",
+    "author": "Ana Rodríguez",
+    "date": "2025-11-02",
+    "category": "comunidad",
+    "readTime": 4,
+    "image": "/images/devocional-comunidad.jpg",
+    "tags": ["comunidad", "iglesia", "compañerismo", "crecimiento"],
+    "featured": false,
+    "excerpt": "Descubre por qué la comunidad cristiana es esencial para nuestro crecimiento espiritual.",
+    "reflection": [
+      "¿Cómo te has beneficiado de la comunidad cristiana?",
+      "¿De qué maneras puedes contribuir al crecimiento de otros?",
+      "¿Qué obstáculos te impiden participar más activamente en la comunidad?"
+    ],
+    "prayer": "Señor, gracias por tu iglesia y por la comunidad de creyentes. Ayúdanos a ser parte activa del cuerpo de Cristo, sirviendo y edificando unos a otros en amor. Que nuestra unidad sea testimonio de tu amor. Amén."
+  },
+  {
+    "id": 6,
+    "title": "Confiando en los Tiempos de Dios",
+    "subtitle": "Esperando en Su perfecta cronología",
+    "content": "En nuestra cultura de gratificación instantánea, esperar puede ser una de las disciplinas más difíciles. Sin embargo, aprender a confiar en los tiempos de Dios...",
+    "verse": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.",
+    "reference": "Eclesiastés 3:1",
+    "author": "Carmen Torres",
+    "date": "2025-10-31",
+    "category": "paciencia",
+    "readTime": 5,
+    "image": "/images/devocional-tiempo.jpg",
+    "tags": ["paciencia", "espera", "tiempos de Dios", "confianza"],
+    "featured": false,
+    "excerpt": "Aprende a confiar en la perfecta cronología de Dios y encontrar paz en la espera.",
+    "reflection": [
+      "¿En qué área de tu vida necesitas tener más paciencia?",
+      "¿Cómo puedes aprovechar los tiempos de espera para crecer espiritualmente?",
+      "¿Qué te enseña la Biblia sobre la paciencia de Dios contigo?"
+    ],
+    "prayer": "Padre, ayúdanos a confiar en tus tiempos perfectos. Danos paciencia para esperar en ti y sabiduría para aprovechar cada temporada de nuestras vidas. Que aprendamos a descansar en tu soberanía. En el nombre de Jesús, amén."
+  }
+]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="churchGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#002B49;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo circular -->
+  <circle cx="16" cy="16" r="15" fill="url(#churchGradient)" stroke="#D9B870" stroke-width="2"/>
+  
+  <!-- Cruz superior -->
+  <rect x="15" y="4" width="2" height="6" fill="#D9B870"/>
+  <rect x="13" y="6" width="6" height="2" fill="#D9B870"/>
+  
+  <!-- Torre de iglesia -->
+  <rect x="13" y="10" width="6" height="8" fill="#D9B870" rx="1"/>
+  
+  <!-- Base de iglesia -->
+  <rect x="10" y="18" width="12" height="10" fill="#D9B870" rx="1"/>
+  
+  <!-- Puerta -->
+  <rect x="14.5" y="22" width="3" height="6" fill="#002B49" rx="1.5"/>
+  
+  <!-- Ventanas -->
+  <circle cx="13" cy="24" r="1" fill="#002B49"/>
+  <circle cx="19" cy="24" r="1" fill="#002B49"/>
+</svg>
