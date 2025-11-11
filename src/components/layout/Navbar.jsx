@@ -28,20 +28,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 flex-shrink-0">
-            <div className="w-10 h-10 bg-primary-500 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">IA</span>
-            </div>
-            <div className="hidden sm:block">
-              <div className="font-display font-bold text-primary-500 text-xl">
-                {siteConfig.church.name}
-              </div>
-              <div className="text-sm text-gray-500 -mt-1">
+            <div className="flex flex-col items-center">
+              <img 
+                src="/logo.png" 
+                alt="IACYM Santa Anita Logo" 
+                className="h-12 w-auto object-contain"
+              />
+              <div className="hidden sm:block text-xs text-gray-500 mt-1">
                 {siteConfig.church.tagline}
-              </div>
-            </div>
-            <div className="sm:hidden">
-              <div className="font-display font-bold text-primary-500 text-lg">
-                IACYM
               </div>
             </div>
           </Link>
